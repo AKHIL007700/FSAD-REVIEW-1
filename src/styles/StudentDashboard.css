@@ -1,0 +1,223 @@
+.student-dashboard-container {
+  min-height: 100vh;
+  background: #f7fafc;
+}
+
+.student-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.no-records {
+  background: white;
+  padding: 3rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.no-records h3 {
+  color: #2d3748;
+  margin: 0 0 1rem 0;
+  font-size: 1.75rem;
+}
+
+.no-records p {
+  color: #718096;
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.performance-overview {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.performance-overview h2 {
+  color: #2d3748;
+  font-size: 2rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.performance-overview p {
+  color: #718096;
+  font-size: 1.1rem;
+}
+
+.performance-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e2e8f0;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card-header h3 {
+  color: #2d3748;
+  margin: 0;
+  font-size: 1.75rem;
+}
+
+.marks-display {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.subject-mark {
+  background: #f7fafc;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.subject-mark:hover {
+  border-color: #4299e1;
+  transform: translateY(-2px);
+}
+
+.subject-label {
+  display: block;
+  color: #718096;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.mark-value {
+  display: block;
+  color: #2d3748;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.totals-display {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+.total-item {
+  text-align: center;
+}
+
+.total-label {
+  display: block;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.total-value {
+  display: block;
+  color: white;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.recommendation-section {
+  background: #f7fafc;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.recommendation-section h4 {
+  color: #2d3748;
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+}
+
+.recommendation-message {
+  color: #4a5568;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin: 0 0 1.5rem 0;
+  padding: 1rem;
+  background: white;
+  border-radius: 8px;
+  border-left: 4px solid #4299e1;
+}
+
+.recommendation-section h5 {
+  color: #2d3748;
+  margin: 0 0 0.75rem 0;
+  font-size: 1.1rem;
+}
+
+.tips-list {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #4a5568;
+  line-height: 1.8;
+}
+
+.tips-list li {
+  margin-bottom: 0.5rem;
+}
+
+.record-date {
+  text-align: right;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+.record-date small {
+  color: #a0aec0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .student-content {
+    padding: 1rem;
+  }
+
+  .performance-card {
+    padding: 1.5rem;
+  }
+
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card-header h3 {
+    font-size: 1.5rem;
+  }
+
+  .marks-display {
+    grid-template-columns: 1fr;
+  }
+
+  .totals-display {
+    grid-template-columns: 1fr;
+  }
+
+  .mark-value {
+    font-size: 1.5rem;
+  }
+
+  .total-value {
+    font-size: 1.75rem;
+  }
+}
